@@ -1,0 +1,142 @@
+
+/* UNIVERSAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* POST BOX */
+.post-box {
+    width: fit-content;
+    height: fit-content;
+
+    background-color: lightgray;
+    border-radius: 2rem;
+
+    margin: 1rem auto;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* POST HEADER BOX */
+.post-header-box {
+    border-bottom: 1.5px solid white;
+
+    padding: 1rem;
+    margin-bottom: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: flex-start;
+
+    gap: 1rem;
+}
+
+.author-profile-box {
+    display: flex;
+    gap: 1rem;
+}
+
+.author-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 1.5px solid white;
+}
+
+/* CONTENT BOX */
+.content-box {
+    padding: 0 1rem;
+    padding-bottom: 1rem;
+}
+
+.content-image {
+    width: 400px;
+    height: 100%;
+    object-fit: cover;
+
+    border-radius: 2rem;
+    border: 1.5px solid white;
+}
+
+/* COMMENT BOX */
+
+/* COMMENT INPUT BOX */
+.comment-input-box {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+
+    border-top: 1.5px solid white;
+
+    padding: 1rem;
+}
+
+.comment-input {
+    padding: .5rem;
+    border-radius: 1rem;
+    border-style: hidden;
+    background-color: white;
+    width: 20rem;
+}
+
+.comment-send-btn {
+    padding: .5rem;
+    border-radius: 1rem;
+    border-style: hidden;
+    background-color: white;
+    cursor: pointer;
+}
+
+.comment-send-btn:active {
+    background-color: black;
+    color: white;
+}
+
+/* COMMENT DISPLAY BOX */
+.comment-display-box {
+    padding: 1rem;
+
+    border-top: 1.5px solid white;
+}
+
+.comment-display-box div:last-child {
+    padding: 0;
+}
+
+/* SINGLE COMMENT BOX */
+.single-comment-box {
+    padding-bottom: 1rem;
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 1rem;
+}
+
+.commentor-profile-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 1.5px solid white;
+}
+
+/* COMMENT CONTENT BOX */
+.comment-content-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
