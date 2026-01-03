@@ -45,7 +45,7 @@ export default function CommentDisplayBox( { comments } ) {
             </div>
 
             { comments.map((comment, index) => (
-                <SingleCommentBox key={ index } text={ comment }/>
+                <SingleCommentBox key={ index } text={ comment.desc }/>
             )) }
 
         </div>
